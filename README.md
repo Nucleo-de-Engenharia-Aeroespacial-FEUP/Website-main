@@ -1,6 +1,6 @@
 # Website-main
 
-**Como foi feito o setup, nunca trabalhes diretamente na main, pois é a versão oficial do site e está protegida (ou seja, não consegues fazer um push para esta). Trabalha numa branch e depois pede uma revisão através de um PR (Pull-request)
+**Como foi feito o setup, nunca trabalhes diretamente na main, pois é a versão oficial do site e está protegida (ou seja, não consegues fazer um push para esta). Trabalha numa branch e depois pede uma revisão através de um PR (Pull-request)**
 
 Quem faz o quê:
 
