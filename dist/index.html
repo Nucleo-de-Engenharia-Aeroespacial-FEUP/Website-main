@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9e392b">
+  <meta name="description" content="NAERO FEUP — Núcleo de Estudantes de Engenharia Aeroespacial. Conhece o núcleo, explora recursos e encontra a tua comunidade na FEUP.">
+  <meta property="og:title" content="NAERO FEUP — Da FEUP para mais longe.">
+  <meta property="og:description" content="Um ponto de encontro para a comunidade de Engenharia Aeroespacial da FEUP.">
+  <meta property="og:image" content="/assets/earth-sunrise.jpg">
+  <title>NAERO FEUP — Da FEUP para mais longe.</title>
+  <link rel="icon" type="image/jpeg" href="assets/naero-logo.jpg">
+  <link rel="preload" href="assets/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar para o conteúdo</a>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20 4 12C-2 5 7 0 12 7c5-7 14-2 8 5l-8 8Z"/></symbol>
+    <symbol id="orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><ellipse cx="12" cy="12" rx="11" ry="3.5" transform="rotate(-25 12 12)"/><path d="m18 3 1-2m2 6 2-1"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand" aria-label="NAERO FEUP — Início">
+        <img src="assets/naero-logo.jpg" alt="" width="48" height="48">
+        <span class="brand-name">NAERO<span>FEUP</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a class="is-active" href="#inicio" data-i18n="nav.home">Início</a>
+        <a href="#nucleo" data-i18n="nav.about">O núcleo</a>
+        <a href="#atividades" data-i18n="nav.activities">Atividades</a>
+        <a href="#recursos" data-i18n="nav.resources">Recursos</a>
+        <a href="#contactos" data-i18n="nav.contact">Contactos</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="language-switch" type="button" aria-label="Switch to English" title="Switch to English"><span class="lang-pt is-selected">PT</span><span class="language-divider">/</span><span class="lang-en">EN</span></button>
+        <a class="button button-small nav-join" href="#junta-te"><span data-i18n="nav.join">Junta-te a nós</span><svg class="icon"><use href="#arrow-up"/></svg></a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação móvel" hidden>
+      <a href="#inicio" data-i18n="nav.home">Início</a><a href="#nucleo" data-i18n="nav.about">O núcleo</a><a href="#atividades" data-i18n="nav.activities">Atividades</a><a href="#recursos" data-i18n="nav.resources">Recursos</a><a href="#contactos" data-i18n="nav.contact">Contactos</a><a href="#junta-te" data-i18n="nav.join">Junta-te a nós</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-anchor" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span><span data-i18n="hero.eyebrow">ENGENHARIA AEROESPACIAL · FEUP</span></p>
+          <h1 id="hero-title"><span data-i18n="hero.line1">Da FEUP</span><br><span data-i18n="hero.line2">para</span> <span class="accent" data-i18n="hero.line3">mais<br> longe.</span></h1>
+          <p class="hero-description" data-i18n="hero.description">Os pés na faculdade. Os olhos no futuro. O teu núcleo de Engenharia Aeroespacial está aqui para fazer esta viagem contigo.</p>
+          <div class="hero-buttons">
+            <a class="button" href="#nucleo"><span data-i18n="hero.cta">Conhece o NAERO</span><svg class="icon"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="https://www.instagram.com/naero_feup/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#instagram"/></svg><span>@naero_feup</span><span class="sr-only" data-i18n="newTab">(abre numa nova janela)</span></a>
+          </div>
+          <div class="hero-bottom"><span class="tiny-cross" aria-hidden="true">+</span><p data-i18n="hero.bottom">De estudantes, para estudantes.<br>Com a ambição de ir mais longe.</p></div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit-decoration" aria-hidden="true"><svg viewBox="0 0 620 660"><ellipse cx="305" cy="340" rx="298" ry="101" transform="rotate(-27 305 340)"/><circle cx="537" cy="194" r="5"/></svg></div>
+          <div class="space-window">
+            <img class="hero-image" src="assets/earth-sunrise.jpg" alt="Nascer do Sol sobre o horizonte da Terra, fotografado a partir da Estação Espacial Internacional" width="1600" height="1067" fetchpriority="high" data-alt="hero.imageAlt">
+            <div class="window-top"><span class="mini-plus">+</span><span>PORTO, PORTUGAL</span><span class="mini-plus">+</span></div>
+            <div class="window-caption"><span data-i18n="hero.visualLabel">A PRÓXIMA GERAÇÃO<br>COMEÇA AQUI.</span><span class="window-arrow" aria-hidden="true">↗</span></div>
+          </div>
+          <span class="visual-side-label" data-i18n="hero.side">UMA COMUNIDADE. INFINITAS POSSIBILIDADES.</span>
+          <div class="visual-note"><span class="visual-note-dot"></span><span data-i18n="hero.imageCredit">UM NOVO HORIZONTE · IMAGEM NASA / ISS</span><a href="https://www.nasa.gov/image-article/sunrise-across-our-world/" target="_blank" rel="noopener noreferrer" aria-label="Fonte da fotografia NASA"><svg class="icon"><use href="#arrow-up"/></svg></a></div>
+        </div>
+      </div>
+      <div class="container quick-links">
+        <a href="#nucleo"><span class="quick-number">01</span><span data-i18n="quick.about">O teu núcleo</span><svg class="icon"><use href="#arrow-up"/></svg></a>
+        <a href="#recursos"><span class="quick-number">02</span><span data-i18n="quick.resources">Tudo para o teu percurso</span><svg class="icon"><use href="#arrow-up"/></svg></a>
+        <a href="#junta-te"><span class="quick-number">03</span><span data-i18n="quick.join">Faz parte da viagem</span><svg class="icon"><use href="#arrow-up"/></svg></a>
+      </div>
+    </section>
+
+    <section class="about-section section-anchor" id="nucleo" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-label"><span>01 /</span><span data-i18n="about.label">O NÚCLEO</span></p>
+        <div class="about-grid">
+          <div><h2 id="about-title" data-i18n="about.title">Mais do que um curso.<br><span class="muted-heading">Uma comunidade.</span></h2><a class="underlined-link" href="https://www.instagram.com/naero_feup/" target="_blank" rel="noopener noreferrer"><span data-i18n="about.link">Vem conhecer-nos</span><svg class="icon"><use href="#arrow-up"/></svg></a></div>
+          <div class="about-copy"><p class="lead" data-i18n="about.intro">Somos o NAERO, o Núcleo de Estudantes de Engenharia Aeroespacial da Faculdade de Engenharia da Universidade do Porto.</p><p data-i18n="about.body">Acreditamos num percurso feito em conjunto: com espaço para perguntas, partilha de ideias e novas ligações. Da primeira aula ao próximo desafio, há sempre mais para descobrir.</p>
+            <div class="purpose-list"><div><span class="purpose-number">01</span><h3 data-i18n="about.purpose1">Dar voz aos estudantes</h3><svg class="icon"><use href="#plus"/></svg></div><div><span class="purpose-number">02</span><h3 data-i18n="about.purpose2">Aproximar pessoas e ideias</h3><svg class="icon"><use href="#plus"/></svg></div><div><span class="purpose-number">03</span><h3 data-i18n="about.purpose3">Abrir novos horizontes</h3><svg class="icon"><use href="#plus"/></svg></div></div>
+          </div>
+        </div>
+        <div class="home-strip"><span data-i18n="about.home">O NOSSO PONTO DE PARTIDA</span><a href="https://www.up.pt/feup/pt/" target="_blank" rel="noopener noreferrer"><strong>FEUP</strong><span data-i18n="about.faculty">Faculdade de Engenharia<br>Universidade do Porto</span><svg class="icon"><use href="#arrow-up"/></svg></a><span class="home-strip-end">PORTO · PT</span></div>
+      </div>
+    </section>
+
+    <section class="activities-section section-anchor" id="atividades" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-label"><span>02 /</span><span data-i18n="activities.label">PARA LÁ DAS AULAS</span></p><h2 id="activities-title" data-i18n="activities.title">A curiosidade não<br>fica na sala.</h2></div><div class="section-intro"><p data-i18n="activities.intro">Conhecimento, novas perspetivas e pessoas com a mesma vontade de explorar.</p><a class="underlined-link" href="https://www.instagram.com/naero_feup/" target="_blank" rel="noopener noreferrer"><span data-i18n="activities.link">Acompanha as atividades</span><svg class="icon"><use href="#arrow-up"/></svg></a></div></div>
+        <div class="activity-grid">
+          <button class="activity-card" type="button" data-topic="learn" aria-haspopup="dialog"><div class="activity-image"><img src="assets/aeronautics.jpg" alt="Aeronave experimental da NASA num hangar" width="1100" height="733" loading="lazy" data-alt="activities.learnAlt"><span class="activity-tag" data-i18n="activities.tag1">CONHECIMENTO</span><span class="card-arrow"><svg class="icon"><use href="#arrow-up"/></svg></span></div><div class="activity-text"><span class="small-index">01 —</span><h3 data-i18n="activities.card1">Aprender. Experimentar.<br>Ir mais além.</h3><p data-i18n="activities.desc1">Novas ferramentas para a tua curiosidade.</p></div></button>
+          <button class="activity-card" type="button" data-topic="explore" aria-haspopup="dialog"><div class="activity-image"><img src="assets/space-station.jpg" alt="Estação Espacial Internacional em órbita da Terra" width="1100" height="733" loading="lazy" data-alt="activities.exploreAlt"><span class="activity-tag" data-i18n="activities.tag2">AEROESPACIAL</span><span class="card-arrow"><svg class="icon"><use href="#arrow-up"/></svg></span></div><div class="activity-text"><span class="small-index">02 —</span><h3 data-i18n="activities.card2">Um setor inteiro<br>para descobrir.</h3><p data-i18n="activities.desc2">Do que estudas ao que podes vir a fazer.</p></div></button>
+          <button class="activity-card community-card" type="button" data-topic="connect" aria-haspopup="dialog"><div class="activity-image community-art" aria-hidden="true"><span class="community-orbit co-1"></span><span class="community-orbit co-2"></span><span class="community-orbit co-3"></span><span class="community-art-type">NÓS<span>+</span></span><span class="activity-tag" data-i18n="activities.tag3">COMUNIDADE</span><span class="card-arrow"><svg class="icon"><use href="#arrow-up"/></svg></span><span class="community-art-footer">NAERO / FEUP</span></div><div class="activity-text"><span class="small-index">03 —</span><h3 data-i18n="activities.card3">A melhor parte?<br>As pessoas.</h3><p data-i18n="activities.desc3">Encontra quem partilha a tua órbita.</p></div></button>
+        </div>
+        <p class="activities-note"><span class="status-dot"></span><span data-i18n="activities.note">Datas, inscrições e novidades: acompanha as publicações do núcleo no Instagram.</span></p>
+      </div>
+    </section>
+
+    <section class="join-section section-anchor" id="junta-te" aria-labelledby="join-title">
+      <div class="container"><div class="join-panel"><div class="join-art" aria-hidden="true"><span class="join-orbit jo-1"></span><span class="join-orbit jo-2"></span><span class="join-orbit jo-3"></span><span class="join-orbit jo-4"></span><span class="join-star">✳</span><span class="join-art-text">NEXT<br>STOP:<br><span>NAERO.</span></span></div><div class="join-copy"><p class="eyebrow"><span class="status-dot"></span><span data-i18n="join.label">FAZ PARTE DO NAERO</span></p><h2 id="join-title" data-i18n="join.title">Há espaço<br>para a tua ambição.</h2><p data-i18n="join.body">Tens ideias, curiosidade e vontade de fazer acontecer? Descobre como te podes juntar ao núcleo e contribuir para a comunidade de Aeroespacial.</p><a class="button button-cream" href="https://www.instagram.com/naero_feup/" target="_blank" rel="noopener noreferrer"><span data-i18n="join.cta">Descobre como participar</span><svg class="icon"><use href="#arrow-up"/></svg></a><p class="join-note" data-i18n="join.note">Consulta os recrutamentos e os respetivos prazos no Instagram do NAERO.</p></div></div></div>
+    </section>
+
+    <section class="resources-section section-anchor" id="recursos" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-label"><span>03 /</span><span data-i18n="resources.label">RECURSOS</span></p><h2 id="resources-title" data-i18n="resources.title">Menos procura.<br>Mais descoberta.</h2></div><p class="section-intro" data-i18n="resources.intro">Os atalhos úteis para o teu dia a dia na FEUP, reunidos num só lugar.</p></div>
+        <div class="resources-toolbar"><div class="filter-group" role="group" aria-label="Filtrar recursos"><button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true" data-i18n="resources.all">Todos</button><button type="button" class="filter-button" data-filter="academic" aria-pressed="false" data-i18n="resources.academic">Académico</button><button type="button" class="filter-button" data-filter="campus" aria-pressed="false" data-i18n="resources.campus">Vida na FEUP</button><button type="button" class="filter-button" data-filter="aerospace" aria-pressed="false" data-i18n="resources.aerospace">Aeroespacial</button></div><label class="search-box"><svg class="icon"><use href="#search"/></svg><span class="sr-only" data-i18n="resources.searchLabel">Pesquisar recursos</span><input type="search" id="resource-search" placeholder="O que procuras?" autocomplete="off" data-placeholder="resources.searchPlaceholder"></label></div>
+        <p class="sr-only" id="resource-status" role="status" aria-live="polite"></p>
+        <div class="resource-grid" id="resource-grid"></div>
+        <div class="empty-state" id="empty-state" hidden><svg class="icon"><use href="#search"/></svg><h3 data-i18n="resources.emptyTitle">Ainda não encontrámos esse recurso.</h3><p data-i18n="resources.emptyBody">Experimenta outra palavra ou volta a ver todos os recursos.</p><button class="underlined-link" id="reset-resources" type="button" data-i18n="resources.reset">Limpar pesquisa</button></div>
+        <noscript><p>Consulta os recursos oficiais: <a href="https://sigarra.up.pt/feup/pt/web_page.inicial">SIGARRA</a>, <a href="https://moodle.up.pt/">Moodle</a>, <a href="https://feup.libguides.com/">Biblioteca FEUP</a>, <a href="https://www.up.pt/portal/pt/sasup/">SASUP</a>.</p></noscript>
+        <div class="resource-footnote"><svg class="icon"><use href="#arrow-up"/></svg><p data-i18n="resources.footnote">Os recursos abrem nas plataformas oficiais. Alguns serviços da U.Porto requerem autenticação institucional.</p></div>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title"><div class="container faq-grid"><div><p class="section-label"><span>04 /</span><span data-i18n="faq.label">ANTES DE DESCOLAR</span></p><h2 id="faq-title" data-i18n="faq.title">Ficou alguma<br>pergunta no ar?</h2></div><div class="faq-list">
+      <details><summary><span data-i18n="faq.q1">O que é o NAERO?</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq.a1">É o Núcleo de Estudantes de Engenharia Aeroespacial da Faculdade de Engenharia da Universidade do Porto. Um ponto de encontro para a comunidade de Aeroespacial na FEUP.</p></details>
+      <details><summary><span data-i18n="faq.q2">Como me posso juntar ao núcleo?</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq.a2">Acompanha os recrutamentos anunciados em @naero_feup. As condições, os prazos e a forma de candidatura são divulgados pelo núcleo nas suas publicações. Também podes contactar a equipa pelo Instagram.</p></details>
+      <details><summary><span data-i18n="faq.q3">Onde encontro as próximas atividades?</span><svg class="icon"><use href="#plus"/></svg></summary><p data-i18n="faq.a3">No Instagram @naero_feup encontras as novidades do núcleo. Confirma sempre os detalhes de cada atividade e os respetivos links de inscrição na publicação original.</p></details>
+      <details><summary><span data-i18n="faq.q4">Onde posso saber mais sobre o curso?</span><svg class="icon"><use href="#plus"/></svg></summary><p><span data-i18n="faq.a4">Começa pela informação oficial da FEUP e consulta o SIGARRA para as unidades curriculares e o funcionamento do curso.</span> <a href="https://www.up.pt/feup/documents/52/folha_de_curso_LAERO.pdf" target="_blank" rel="noopener noreferrer" data-i18n="faq.courseLink">Ver apresentação do curso ↗</a></p></details>
+    </div></div></section>
+
+    <section class="contact-section section-anchor" id="contactos" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="eyebrow" data-i18n="contact.label">UMA IDEIA? UMA DÚVIDA? UM OLÁ?</p><h2 id="contact-title" data-i18n="contact.title">Vamos pôr<br>ideias em órbita.</h2></div><div class="contact-action"><p data-i18n="contact.body">O próximo contacto pode ser o início de uma boa história. Fala com o NAERO.</p><a class="button button-cream" href="https://www.instagram.com/naero_feup/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#instagram"/></svg><span data-i18n="contact.cta">Fala connosco</span><svg class="icon"><use href="#arrow-up"/></svg></a><span class="contact-handle">@naero_feup</span></div></div><div class="contact-orbit" aria-hidden="true"></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-about"><a href="#inicio" class="brand"><img src="assets/naero-logo.jpg" width="48" height="48" alt="Logótipo NAERO"><span class="brand-name">NAERO<span>FEUP</span></span></a><p data-i18n="footer.description">Núcleo de Estudantes de<br>Engenharia Aeroespacial da FEUP.</p><a class="footer-social" href="https://www.instagram.com/naero_feup/" target="_blank" rel="noopener noreferrer" aria-label="NAERO no Instagram"><svg class="icon"><use href="#instagram"/></svg><svg class="icon"><use href="#arrow-up"/></svg></a></div><div class="footer-navigation"><h3 data-i18n="footer.explore">EXPLORAR</h3><a href="#nucleo" data-i18n="nav.about">O núcleo</a><a href="#atividades" data-i18n="nav.activities">Atividades</a><a href="#recursos" data-i18n="nav.resources">Recursos</a><a href="#junta-te" data-i18n="nav.join">Junta-te a nós</a></div><div class="footer-location"><h3 data-i18n="footer.location">PONTO DE ENCONTRO</h3><p>Faculdade de Engenharia<br>Universidade do Porto<br>Rua Dr. Roberto Frias, s/n<br>4200-465 Porto, Portugal</p><a href="https://www.google.com/maps/search/?api=1&query=Faculdade+de+Engenharia+Universidade+do+Porto" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.map">Ver localização da FEUP</span><svg class="icon"><use href="#arrow-up"/></svg></a></div><a class="back-to-top" href="#inicio" aria-label="Voltar ao início"><svg class="icon"><use href="#arrow-up"/></svg></a></div><div class="footer-bottom"><p>© <span id="year">2026</span> NAERO FEUP <span class="footer-separator">/</span> <span data-i18n="footer.concept">Proposta de website</span></p><div><button type="button" data-dialog="credits" data-i18n="footer.credits">Créditos e fontes</button><button type="button" data-dialog="privacy" data-i18n="footer.privacy">Privacidade</button><span class="footer-signoff" data-i18n="footer.signoff">FEITO PARA IR MAIS LONGE ↗</span></div></div></div></footer>
+
+  <dialog id="info-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button type="button" class="dialog-close" aria-label="Fechar"><svg class="icon"><use href="#close"/></svg></button><p class="section-label" id="dialog-label"></p><h2 id="dialog-title"></h2><div id="dialog-body"></div></div></dialog>
+</body>
+</html>
